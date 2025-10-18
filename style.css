@@ -1,0 +1,94 @@
+/* === General Styling === */
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  color: #333;
+  background: linear-gradient(135deg, #f3f3f3, #ffe0b5);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* === Header === */
+.gallery-header {
+  text-align: center;
+  padding: 2rem 1rem;
+  background: linear-gradient(90deg, #ffd6a5, #ffc896);
+  color: #2f2f2f;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  animation: fadeInDown 1s ease;
+}
+
+.gallery-header h1 {
+  margin-bottom: 0.5rem;
+}
+
+/* === Gallery Grid === */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1rem;
+  padding: 2rem;
+  flex-grow: 1;
+  animation: fadeInUp 1s ease;
+}
+
+.photo {
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.photo:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.photo img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  display: block;
+  border-radius: 12px;
+  transition: transform 0.4s ease;
+}
+
+.photo img:hover {
+  transform: scale(1.1);
+}
+
+/* === Footer === */
+.gallery-footer {
+  text-align: center;
+  background: linear-gradient(90deg, #ffd6a5, #ffc896);
+  padding: 1rem;
+  color: #2f2f2f;
+  font-weight: 500;
+}
+
+/* === Animations === */
+@keyframes fadeInDown {
+  from { opacity: 0; transform: translateY(-30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* === Responsive === */
+@media (max-width: 768px) {
+  .photo img {
+    height: 200px;
+  }
+}
+
+@media (max-width: 480px) {
+  .photo img {
+    height: 180px;
+  }
+}

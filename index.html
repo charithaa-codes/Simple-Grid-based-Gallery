@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aesthetic Nature & Cozy Gallery 🌿</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      background: linear-gradient(135deg, #f5e6da, #f1c49b);
+      color: #333;
+    }
+
+    header {
+      text-align: center;
+      padding: 2rem;
+      background: linear-gradient(90deg, #f1c49b, #f5e6da);
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    header h1 {
+      font-size: 2.3rem;
+      color: #2b2b2b;
+    }
+
+    header p {
+      font-size: 1.1rem;
+      color: #555;
+    }
+
+    .gallery-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+      padding: 2rem;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .gallery-item {
+      border-radius: 15px;
+      overflow: hidden;
+      position: relative;
+      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+      transition: transform 0.4s ease, box-shadow 0.3s ease;
+      background: #fff3e6;
+      height: 230px;
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .gallery-item:hover {
+      transform: scale(1.05);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    }
+
+    footer {
+      text-align: center;
+      padding: 1rem;
+      font-size: 0.9rem;
+      color: #555;
+      background-color: #f1c49b;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Aesthetic Gallery 🌿</h1>
+    <p>Blending Nature & Cozy Vibes ✨</p>
+  </header>
+
+  <section class="gallery-container">
+    <!-- Nature Images -->
+    <div class="gallery-item"><img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb" alt="Mountain lake"></div>
+    <div class="gallery-item"><img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e" alt="Ocean waves"></div>
+    <div class="gallery-item"><img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470" alt="Forest morning"></div>
+
+    <!-- Cozy Images -->
+    <div class="gallery-item"><img src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4" alt="Cozy room"></div>
+    <div class="gallery-item"><img src="https://images.unsplash.com/photo-1558788353-f76d92427f16" alt="Golden Retriever dog"></div>
+    <div class="gallery-item"><img src="https://images.unsplash.com/photo-1500048993953-d23a436266cf" alt="Warm candle light"></div>
+  </section>
+
+  <footer>
+    © 2025 Aesthetic Gallery | Designed with 💖 using HTML & CSS
+  </footer>
+</body>
+</html>
